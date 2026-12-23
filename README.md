@@ -4,14 +4,13 @@
 
 ## Program description
 
-By opting in to the Elkins Chevrolet LLC customer care text messaging program, you agree to receive text messages related to your interactions with Elkins Chevrolet. Messages may include:
+By opting in to receive SMS messages from Elkins Chevrolet LLC, you agree to receive customer care messages.
 
-- Vehicle service and repair updates.
-- Appointment reminders and scheduling assistance.
-- Vehicle, parts, and order notifications.
-- Responses to inquiries and other account-related assistance.
-
-This program is for customer care communications, not promotional or marketing messages.
+Message frequency: Message frequency may vary. On average, 1-2 messages per month.
+Opt-out: You can opt out at any time by replying STOP.
+Help: Reply HELP for assistance.
+Message and data rates: Message and data rates may apply.
+Privacy: Please review our Privacy Policy at https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP
 
 ## Consent
 
