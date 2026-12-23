@@ -15,9 +15,13 @@ This program is for customer care communications, not promotional or marketing m
 
 ## Consent
 
-By providing your mobile number and expressly opting in, you consent to receive the customer care text messages described above at that number. Consent to receive text messages is **not a condition of purchasing** a vehicle, product, or service.
+By providing your mobile number and opting in to receive SMS messages from Elkins Chevrolet LLC, you agree to receive customer care messages.
 
-Please provide a mobile number that you are authorized to use. You agree to notify us if you change or no longer use that number.
+Message frequency: Message frequency may vary. On average, 1-2 messages per month.
+Opt-out: Reply STOP to cancel at any time.
+Help: Reply HELP for assistance.
+Privacy Policy: https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP
+Message and data rates may apply.
 
 ## Message frequency and charges
 
