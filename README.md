@@ -19,7 +19,7 @@ By providing your mobile number and opting in to receive SMS messages from Elkin
 Message frequency: Message frequency may vary. On average, 1-2 messages per month.
 Opt-out: Reply STOP to cancel at any time.
 Help: Reply HELP for assistance.
-Privacy Policy: https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP
+Privacy Policy: [https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP](https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP)
 Message and data rates may apply.
 
 ## Message frequency and charges
