@@ -10,7 +10,7 @@ Message frequency: Message frequency may vary. On average, 1-2 messages per mont
 Message and data rates: Message and data rates may apply.
 Opt-out: Reply STOP to cancel at any time.
 Help: Reply HELP for assistance.
-Privacy Policy: https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP
+Privacy Policy: [https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP](https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP)
 
 ## Consent
 
