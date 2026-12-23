@@ -7,10 +7,10 @@
 By opting in to receive SMS messages from Elkins Chevrolet LLC, you agree to receive customer care messages.
 
 Message frequency: Message frequency may vary. On average, 1-2 messages per month.
-Opt-out: You can opt out at any time by replying STOP.
-Help: Reply HELP for assistance.
 Message and data rates: Message and data rates may apply.
-Privacy: Please review our Privacy Policy at https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP
+Opt-out: Reply STOP to cancel at any time.
+Help: Reply HELP for assistance.
+Privacy Policy: https://github.com/gotoconnecttestuser-arch/Elkins_Chevrolet_LLC_PP
 
 ## Consent
 
